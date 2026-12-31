@@ -1,1 +1,3 @@
-# college-demo-website
+# College Demo Website
+
+Demo college website template.
